@@ -32,8 +32,6 @@ The objective of this project is to build a regression model capable of estimati
 Car-Price-Prediction/
 │── app.py
 │── train_model.ipynb
-│── car_price_model.pkl
-│── feature_columns.pkl
 │── requirements.txt
 │── README.md
 │── dataset/
